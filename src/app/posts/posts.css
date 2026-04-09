@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.post {
+    border: 1px solid #ccc;
+    padding: 16px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+.post h2{
+    margin-bottom: 8px;
+    font-size: 2rem;
+    color: blue;
+}
+.post p {
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+}
+.post ul{
+    list-style-type: none;
+    padding-left: 0;
+}
+button {
+    padding: 8px 16px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.comments li{
+    margin-bottom: 8px;
+    font-size: 1rem;
+    color: #5a5656;
+}
+.input{
+    padding: 8px;
+    width: 80%;
+    margin: 18px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}

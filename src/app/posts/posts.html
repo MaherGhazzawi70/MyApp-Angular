@@ -1,0 +1,19 @@
+<div *ngFor="let post of userPosts" class="post">
+  <h2>{{ post?.user }}</h2>
+  <p>{{ post?.content }}</p>
+  <div class="action">
+  <button (click)="likePost(post?.id)">
+    {{likedPosts.has(post?.id) ? 'Unlike' : 'Like'}}</button>
+  <span *ngIf="likedPosts.has(post?.id)">Liked</span>
+    </div>
+  <div class="comments">
+    <ul>
+        <li *ngFor="let comment of post?.comments">{{comment}}</li>
+    </ul>
+    <input [(ngModel)]="newComment" placeholder="Kommentar schreiben" class="input">
+
+    <button (click)="addComment(post?.id)">Post Comment</button>
+</div>
+</div>
+
+
